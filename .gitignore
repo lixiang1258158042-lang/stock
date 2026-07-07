@@ -1,0 +1,17 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Runtime logs
+*.log
+*.err
+
+# Local generated data/output
+data/
+logs/
+output/
+
+# Local office temp/doc files
+~$*
+*.docx

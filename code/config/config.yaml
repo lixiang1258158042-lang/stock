@@ -1,0 +1,60 @@
+system:
+  data_dir: "D:/stock/data"
+  output_dir: "D:/stock/output"
+  log_dir: "D:/stock/logs"
+
+funds:
+  total: 50000
+  hot_track: 45000
+  value_track: 5000
+
+recommendation:
+  source: "eastmoney_live"
+  max_results: 10
+
+market_gate:
+  hot_threshold: 0.60
+  cold_threshold: 0.30
+  ma_period: 20
+
+hot_track:
+  top_industries: 3
+  min_score_items: 4
+  top_signal_threshold: 85
+  min_amount: 50000000
+  max_accel_ratio: 3.5
+  robust_max_accel_ratio: 2.2
+  max_atr_ratio: 0.06
+  industry_cap: 0.30
+  max_holdings: 2
+  normal_position_pct: 0.18
+  top_position_pct: 0.30
+
+value_track:
+  min_bars: 120
+  price_min: 3
+  price_max: 80
+  min_amount_20d: 25000000
+  min_ret_60d: -18
+  ma60_distance: 0.86
+  amount_stability: 0.65
+  min_score: 65
+  max_holdings: 2
+  max_position_amount: 2500
+
+exit_rules:
+  hot:
+    hard_stop: 0.08
+    chandelier_atr: 3
+    ma10_days: 3
+    ma10_atr: 0.5
+  value:
+    ma60_days: 3
+    repair_pnl: 0.12
+  account_drawdown: 0.06
+
+cost:
+  commission: 0.0003
+  stamp_duty: 0.0005
+  slippage: 0.001
+  lot_size: 100
