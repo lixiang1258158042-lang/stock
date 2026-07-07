@@ -40,6 +40,8 @@ class HotTrackSelector:
         self.lot_size = int(cfg.get("lot_size", 100))
 
     def generate_signals(self, date: Any, env: str) -> list[dict[str, Any]]:
+        if self.max_holdings <= 0:
+            return []
         if env == "COLD":
             return []
 
